@@ -1,0 +1,4 @@
+2026-06-20 21:31:12,208 - INFO - pipeline - Reading file: .\data\raw\naukri_jobs.csv
+2026-06-20 21:31:12,212 - INFO - pipeline - Rows loaded: 20
+2026-06-20 21:51:05,598 - INFO - pipeline - Reading file: .\data\raw\naukri_jobs.csv
+2026-06-20 21:51:05,711 - INFO - pipeline - Rows loaded: 20
