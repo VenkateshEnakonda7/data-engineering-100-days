@@ -1,6 +1,4 @@
 # main.py
-
+from src.validation.validate_file import check_file_exists,check_file_size,check_file_extension,check_duplicate_columns,check_mandatory_columns,check_row_count
 from src.ingestion.read_source_file import read_source_file
 
-data = read_source_file(".\\data\\raw\\naukri_jobs.csv")
-print(data)

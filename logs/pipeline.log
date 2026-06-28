@@ -2,3 +2,18 @@
 2026-06-20 21:31:12,212 - INFO - pipeline - Rows loaded: 20
 2026-06-20 21:51:05,598 - INFO - pipeline - Reading file: .\data\raw\naukri_jobs.csv
 2026-06-20 21:51:05,711 - INFO - pipeline - Rows loaded: 20
+2026-06-21 12:06:01,017 - INFO - pipeline - Reading file: .\data\raw\naukri_jobs.csv
+2026-06-21 12:06:01,131 - INFO - pipeline - Rows loaded: 20
+2026-06-22 12:34:44,972 - INFO - pipeline - Reading file: .\data\raw\naukri_jobs.csv
+2026-06-22 12:34:45,024 - INFO - pipeline - Rows loaded: 20
+2026-06-22 12:35:45,633 - INFO - pipeline - Reading file: .\data\raw\naukri_jobs.csv
+2026-06-22 12:35:45,636 - INFO - pipeline - Rows loaded: 20
+2026-06-22 12:42:15,811 - INFO - pipeline - Reading file: .\data\raw\naukri_jobs.csv
+2026-06-22 12:42:15,813 - INFO - pipeline - Rows loaded: 20
+2026-06-22 12:42:15,814 - INFO - pipeline - check the file exists: E:\PyhtonDE\Data_Platform\data-engineering-100-days\data\cleaned\naukri_jobs.csv
+2026-06-22 12:45:15,478 - INFO - pipeline - Reading file: .\data\raw\naukri_jobs.csv
+2026-06-22 12:45:15,481 - INFO - pipeline - Rows loaded: 20
+2026-06-22 12:45:15,481 - INFO - pipeline - check the file exists: E:\PyhtonDE\Data_Platform\data-engineering-100-days\data\cleaned\naukri_jobs.csv
+2026-06-22 12:48:44,614 - INFO - pipeline - Reading file: .\data\raw\naukri_jobs.csv
+2026-06-22 12:48:44,617 - INFO - pipeline - Rows loaded: 20
+2026-06-22 12:48:44,617 - INFO - pipeline - check the file exists: E:\PyhtonDE\Data_Platform\data-engineering-100-days\data\cleaned\naukri_jobs.csv
